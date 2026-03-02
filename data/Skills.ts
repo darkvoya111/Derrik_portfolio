@@ -1,0 +1,75 @@
+export const SkillsGroups = [
+  {
+    id: 1,
+    groupName: 'Backend',
+    icon: 'server',
+    items: [
+      '.NET 8/Core',
+      'C#',
+      'Node.js',
+      'Python',
+      'Java',
+      'REST/GraphQL API Design',
+      'Microservices',
+    ],
+  },
+  {
+    id: 2,
+    groupName: 'Frontend',
+    icon: 'desktop',
+    items: [
+      'Angular (14-18)',
+      'React',
+      'TypeScript',
+      'Tailwind CSS',
+      'State Management (NgRx/Redux)',
+    ],
+  },
+  {
+    id: 3,
+    groupName: 'Data & AI',
+    icon: 'cpu',
+    items: [
+      'PostgreSQL',
+      'SQL Server',
+      'Redis',
+      'MongoDB',
+      'Vector DBs (Pinecone)',
+      'LLM Integration',
+    ],
+  },
+  {
+    id: 4,
+    groupName: 'Cloud & DevOps',
+    icon: 'cloud',
+    items: [
+      'AWS',
+      'Azure',
+      'GCP',
+      'Docker',
+      'Kubernetes',
+      'Terraform (IaC)',
+      'CI/CD (GitHub Actions)',
+    ],
+  },
+  {
+    id: 5,
+    groupName: 'Specialized',
+    icon: 'shield',
+    items: [
+      'KYC/AML Verification',
+      'Blockchain (Web3.js)',
+      'SOC2 & HIPAA Compliance',
+    ],
+  },
+  {
+    id: 6,
+    groupName: 'Leadership',
+    icon: 'users',
+    items: [
+      'Team Mentorship (up to 9 devs)',
+      'Agile/Scrum Master',
+      'Product Roadmap Strategy',
+    ],
+  },
+];
