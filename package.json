@@ -28,7 +28,7 @@
     "react-toastify": "^10.0.5",
     "tailwind-merge": "^2.5.4",
     "tailwindcss-animate": "^1.0.7",
-    "typewriter-effect": "^2.21.0"
+    "typewriter-effect": "^2.22.0"
   },
   "devDependencies": {
     "@react-three/drei": "^9.88.4",
