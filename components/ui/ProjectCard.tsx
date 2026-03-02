@@ -1,8 +1,6 @@
 import Image from 'next/image';
 import React, { useState, memo } from 'react';
-import { FaGithub, FaExternalLinkAlt, FaYoutube } from 'react-icons/fa';
 import Modal from './Modal';
-import { handleMissingLink } from '@/utils/Toaster';
 
 interface ProjectCardProps {
   id: number;
@@ -25,9 +23,9 @@ const ProjectCard = ({
   src,
   title,
   description,
-  githubUrl,
-  sourceUrl,
-  youtubeUrl,
+  githubUrl: _githubUrl,
+  sourceUrl: _sourceUrl,
+  youtubeUrl: _youtubeUrl,
   startDate,
   endDate,
   technologyStack,
@@ -71,78 +69,18 @@ const ProjectCard = ({
             {description}
           </p>
         </div>
-        <div className="z-20 flex justify-around py-4 bg-gradient-to-b from-[#3c087e1f] to-[#3c087e6b] shadow-inner">
-          {githubUrl ? (
-            <a
-              href={githubUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`View ${title} on GitHub`}
-              className="flex items-center text-white z-20 space-x-2"
-              onClick={(e) => e.stopPropagation()}
-            >
-              <FaGithub className="text-xl" />
-              <span className="text-xs mt-0">Github</span>
-            </a>
-          ) : (
-            <div
-              className="flex items-center text-white opacity-50 cursor-not-allowed space-x-2"
-              onClick={() => handleMissingLink('Github')}
-              aria-hidden="true"
-            >
-              <FaGithub className="text-xl" />
-              <span className="text-xs mt-0">N/A</span>
-            </div>
-          )}
 
-          {sourceUrl ? (
-            <a
-              href={sourceUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`View ${title} live demo`}
-              className="flex items-center text-white space-x-2"
-              onClick={(e) => e.stopPropagation()}
-            >
-              <FaExternalLinkAlt className="text-xl" />
-              <span className="text-xs mt-0">Live Demo</span>
-            </a>
-          ) : (
-            <div
-              className="flex items-center text-white opacity-50 cursor-not-allowed space-x-2"
-              onClick={() => handleMissingLink('live demo')}
-              aria-hidden="true"
-            >
-              <FaExternalLinkAlt className="text-xl" />
-              <span className="text-xs mt-0">N/A</span>
-            </div>
-          )}
-
-          {youtubeUrl ? (
-            <a
-              href={youtubeUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`Watch ${title} on YouTube`}
-              className="flex items-center text-white space-x-2"
-              onClick={(e) => e.stopPropagation()}
-            >
-              <FaYoutube className="text-xl" />
-              <span className="text-xs mt-0">Youtube</span>
-            </a>
-          ) : (
-            <div
-              className="flex items-center text-white opacity-50 cursor-not-allowed space-x-2"
-              onClick={() => handleMissingLink('Youtube')}
-              aria-hidden="true"
-            >
-              <FaYoutube className="text-xl" />
-              <span className="text-xs mt-0">N/A</span>
-            </div>
-          )}
+        <div className="px-4 pb-4">
+          <button
+            type="button"
+            className="w-full button-primary rounded-2xl py-2 text-sm font-semibold text-white"
+            onClick={() => setModalOpen(true)}
+          >
+            View details
+          </button>
         </div>
 
-        <div className="absolute inset-0 flex items-start justify-center mt-12 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+        <div className="absolute inset-0 flex items-start justify-center mt-12 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
           <span className="text-white bg-black bg-opacity-50 rounded-lg px-4 py-2 z-20">
             Click the image to view details
           </span>

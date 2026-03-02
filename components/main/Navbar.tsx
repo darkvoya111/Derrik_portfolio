@@ -5,6 +5,7 @@ import Link from 'next/link';
 
 const navLinks = [
   { href: '#services', label: 'Services' },
+  { href: '#projects', label: 'Projects' },
   { href: '#career-timeline', label: 'Career' },
   { href: '#skills', label: 'Skills' },
 ];
